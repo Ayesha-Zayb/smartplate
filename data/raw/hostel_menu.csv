@@ -1,0 +1,22 @@
+day_of_week,meal_type,menu_items,meal_category,popularity_tier
+Monday,Breakfast,Paratha and Omelette with Tea,Standard,High
+Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium
+Monday,Dinner,Chicken Karahi and Naan,Special,High
+Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High
+Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium
+Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low
+Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium
+Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium
+Wednesday,Dinner,Chicken Pulao and Raita,Special,High
+Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High
+Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low
+Thursday,Dinner,Beef Nihari and Naan,Special,High
+Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium
+Friday,Lunch,Chicken Biryani and Raita,Special,High
+Friday,Dinner,Daal Chana and Roti,Vegetarian,Low
+Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High
+Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium
+Saturday,Dinner,Chicken Qorma and Naan,Special,High
+Sunday,Breakfast,Halwa Puri and Lassi,Special,High
+Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium
+Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium

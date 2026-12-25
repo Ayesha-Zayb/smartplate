@@ -1,0 +1,541 @@
+date,day_of_week,meal_type,menu_items,meal_category,popularity_tier,expected_attendance,weather_condition,temperature_c,is_weekend,is_exam_period,special_event,prepared_quantity,actual_demand,data_source
+2026-06-28,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,191,Clear,33.8,1,0,0,148,152,synthetic
+2026-06-28,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,191,Clear,33.8,1,0,0,183,161,synthetic
+2026-06-28,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,191,Clear,33.8,1,0,0,170,143,synthetic
+2026-06-29,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,253,Hot,32.6,0,0,0,196,176,synthetic
+2026-06-29,Monday,Dinner,Chicken Karahi and Naan,Special,High,253,Hot,32.6,0,0,0,242,240,synthetic
+2026-06-29,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,253,Hot,32.6,0,0,0,225,177,synthetic
+2026-06-30,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,240,Clear,34.7,0,0,0,186,162,synthetic
+2026-06-30,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,240,Clear,34.7,0,0,0,230,179,synthetic
+2026-06-30,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,240,Clear,34.7,0,0,0,213,179,synthetic
+2026-07-01,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,260,Clear,32.8,0,0,0,202,174,synthetic
+2026-07-01,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,260,Clear,32.8,0,0,0,249,256,synthetic
+2026-07-01,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,260,Clear,32.8,0,0,0,231,187,synthetic
+2026-07-02,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,244,Hot,33.3,0,0,0,189,185,synthetic
+2026-07-02,Thursday,Dinner,Beef Nihari and Naan,Special,High,244,Hot,33.3,0,0,0,234,240,synthetic
+2026-07-02,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,244,Hot,33.3,0,0,0,217,154,synthetic
+2026-07-03,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,233,Clear,33.7,0,0,0,181,162,synthetic
+2026-07-03,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,233,Clear,33.7,0,0,0,223,173,synthetic
+2026-07-03,Friday,Lunch,Chicken Biryani and Raita,Special,High,233,Clear,33.7,0,0,0,207,224,synthetic
+2026-07-04,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,200,Hot,32.1,1,0,0,155,124,synthetic
+2026-07-04,Saturday,Dinner,Chicken Qorma and Naan,Special,High,200,Hot,32.1,1,0,0,192,194,synthetic
+2026-07-04,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,200,Hot,32.1,1,0,0,178,145,synthetic
+2026-07-05,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,177,Clear,32.6,1,0,0,137,132,synthetic
+2026-07-05,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,177,Clear,32.6,1,0,0,169,150,synthetic
+2026-07-05,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,177,Clear,32.6,1,0,0,157,127,synthetic
+2026-07-06,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,237,Hot,31.2,0,0,0,184,172,synthetic
+2026-07-06,Monday,Dinner,Chicken Karahi and Naan,Special,High,237,Hot,31.2,0,0,0,227,227,synthetic
+2026-07-06,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,237,Hot,31.2,0,0,0,211,156,synthetic
+2026-07-07,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,253,Hot,32.3,0,0,0,196,171,synthetic
+2026-07-07,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,253,Hot,32.3,0,0,0,242,175,synthetic
+2026-07-07,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,253,Hot,32.3,0,0,0,225,176,synthetic
+2026-07-08,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,233,Hot,34.1,0,0,0,181,145,synthetic
+2026-07-08,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,233,Hot,34.1,0,0,0,223,228,synthetic
+2026-07-08,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,233,Hot,34.1,0,0,0,207,158,synthetic
+2026-07-09,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,241,Clear,32.3,0,0,0,187,197,synthetic
+2026-07-09,Thursday,Dinner,Beef Nihari and Naan,Special,High,241,Clear,32.3,0,0,0,231,241,synthetic
+2026-07-09,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,241,Clear,32.3,0,0,0,214,168,synthetic
+2026-07-10,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,242,Hot,33.1,0,0,0,188,155,synthetic
+2026-07-10,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,242,Hot,33.1,0,0,0,232,174,synthetic
+2026-07-10,Friday,Lunch,Chicken Biryani and Raita,Special,High,242,Hot,33.1,0,0,0,215,220,synthetic
+2026-07-11,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,196,Cloudy,30.8,1,0,0,152,130,synthetic
+2026-07-11,Saturday,Dinner,Chicken Qorma and Naan,Special,High,196,Cloudy,30.8,1,0,0,188,197,synthetic
+2026-07-11,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,196,Cloudy,30.8,1,0,0,174,145,synthetic
+2026-07-12,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,177,Hot,31.8,1,0,0,137,120,synthetic
+2026-07-12,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,177,Hot,31.8,1,0,0,169,151,synthetic
+2026-07-12,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,177,Hot,31.8,1,0,0,157,118,synthetic
+2026-07-13,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,243,Clear,29.7,0,0,1,188,182,synthetic
+2026-07-13,Monday,Dinner,Chicken Karahi and Naan,Special,High,243,Clear,29.7,0,0,1,233,265,synthetic
+2026-07-13,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,243,Clear,29.7,0,0,1,216,172,synthetic
+2026-07-14,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,229,Clear,29.6,0,0,1,178,159,synthetic
+2026-07-14,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,229,Clear,29.6,0,0,1,219,186,synthetic
+2026-07-14,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,229,Clear,29.6,0,0,1,204,169,synthetic
+2026-07-15,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,249,Clear,28.4,0,0,0,193,169,synthetic
+2026-07-15,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,249,Clear,28.4,0,0,0,238,249,synthetic
+2026-07-15,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,249,Clear,28.4,0,0,0,221,193,synthetic
+2026-07-16,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,260,Cloudy,29.4,0,0,0,202,219,synthetic
+2026-07-16,Thursday,Dinner,Beef Nihari and Naan,Special,High,260,Cloudy,29.4,0,0,0,249,274,synthetic
+2026-07-16,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,260,Cloudy,29.4,0,0,0,231,181,synthetic
+2026-07-17,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,243,Clear,29.0,0,0,0,188,156,synthetic
+2026-07-17,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,243,Clear,29.0,0,0,0,233,177,synthetic
+2026-07-17,Friday,Lunch,Chicken Biryani and Raita,Special,High,243,Clear,29.0,0,0,0,216,243,synthetic
+2026-07-18,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,201,Clear,28.3,1,0,0,156,141,synthetic
+2026-07-18,Saturday,Dinner,Chicken Qorma and Naan,Special,High,201,Clear,28.3,1,0,0,192,205,synthetic
+2026-07-18,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,201,Clear,28.3,1,0,0,179,166,synthetic
+2026-07-19,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,184,Cloudy,29.5,1,0,0,143,138,synthetic
+2026-07-19,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,184,Cloudy,29.5,1,0,0,176,161,synthetic
+2026-07-19,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,184,Cloudy,29.5,1,0,0,164,132,synthetic
+2026-07-20,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,245,Clear,34.6,0,0,0,190,172,synthetic
+2026-07-20,Monday,Dinner,Chicken Karahi and Naan,Special,High,245,Clear,34.6,0,0,0,235,243,synthetic
+2026-07-20,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,245,Clear,34.6,0,0,0,218,169,synthetic
+2026-07-21,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,248,Clear,31.8,0,0,0,192,176,synthetic
+2026-07-21,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,248,Clear,31.8,0,0,0,237,174,synthetic
+2026-07-21,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,248,Clear,31.8,0,0,0,221,179,synthetic
+2026-07-22,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,239,Clear,29.5,0,0,0,185,168,synthetic
+2026-07-22,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,239,Clear,29.5,0,0,0,229,247,synthetic
+2026-07-22,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,239,Clear,29.5,0,0,0,213,169,synthetic
+2026-07-23,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,247,Hot,32.9,0,0,0,191,189,synthetic
+2026-07-23,Thursday,Dinner,Beef Nihari and Naan,Special,High,247,Hot,32.9,0,0,0,237,236,synthetic
+2026-07-23,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,247,Hot,32.9,0,0,0,220,165,synthetic
+2026-07-24,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,260,Clear,28.8,0,0,0,202,178,synthetic
+2026-07-24,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,260,Clear,28.8,0,0,0,249,193,synthetic
+2026-07-24,Friday,Lunch,Chicken Biryani and Raita,Special,High,260,Clear,28.8,0,0,0,231,254,synthetic
+2026-07-25,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,189,Clear,35.1,1,0,0,147,127,synthetic
+2026-07-25,Saturday,Dinner,Chicken Qorma and Naan,Special,High,189,Clear,35.1,1,0,0,181,200,synthetic
+2026-07-25,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,189,Clear,35.1,1,0,0,168,141,synthetic
+2026-07-26,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,179,Clear,32.3,1,0,0,139,146,synthetic
+2026-07-26,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,179,Clear,32.3,1,0,0,171,155,synthetic
+2026-07-26,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,179,Clear,32.3,1,0,0,159,142,synthetic
+2026-07-27,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,260,Clear,30.9,0,0,0,202,183,synthetic
+2026-07-27,Monday,Dinner,Chicken Karahi and Naan,Special,High,260,Clear,30.9,0,0,0,249,259,synthetic
+2026-07-27,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,260,Clear,30.9,0,0,0,231,195,synthetic
+2026-07-28,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,251,Hot,31.8,0,0,0,195,174,synthetic
+2026-07-28,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,251,Hot,31.8,0,0,0,240,181,synthetic
+2026-07-28,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,251,Hot,31.8,0,0,0,223,177,synthetic
+2026-07-29,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,236,Clear,26.6,0,0,0,183,155,synthetic
+2026-07-29,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,236,Clear,26.6,0,0,0,226,244,synthetic
+2026-07-29,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,236,Clear,26.6,0,0,0,210,171,synthetic
+2026-07-30,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,243,Rainy,28.4,0,0,0,188,206,synthetic
+2026-07-30,Thursday,Dinner,Beef Nihari and Naan,Special,High,243,Rainy,28.4,0,0,0,233,265,synthetic
+2026-07-30,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,243,Rainy,28.4,0,0,0,216,184,synthetic
+2026-07-31,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,241,Hot,35.0,0,0,0,187,156,synthetic
+2026-07-31,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,241,Hot,35.0,0,0,0,231,171,synthetic
+2026-07-31,Friday,Lunch,Chicken Biryani and Raita,Special,High,241,Hot,35.0,0,0,0,214,229,synthetic
+2026-08-01,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,219,Clear,28.9,1,0,0,170,151,synthetic
+2026-08-01,Saturday,Dinner,Chicken Qorma and Naan,Special,High,219,Clear,28.9,1,0,0,210,219,synthetic
+2026-08-01,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,219,Clear,28.9,1,0,0,195,155,synthetic
+2026-08-02,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,206,Cloudy,27.9,1,0,0,160,153,synthetic
+2026-08-02,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,206,Cloudy,27.9,1,0,0,197,168,synthetic
+2026-08-02,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,206,Cloudy,27.9,1,0,0,183,148,synthetic
+2026-08-03,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,243,Hot,31.1,0,0,1,188,164,synthetic
+2026-08-03,Monday,Dinner,Chicken Karahi and Naan,Special,High,243,Hot,31.1,0,0,1,233,245,synthetic
+2026-08-03,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,243,Hot,31.1,0,0,1,216,170,synthetic
+2026-08-04,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,238,Cloudy,27.8,0,0,0,184,176,synthetic
+2026-08-04,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,238,Cloudy,27.8,0,0,0,228,169,synthetic
+2026-08-04,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,238,Cloudy,27.8,0,0,0,212,195,synthetic
+2026-08-05,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,239,Clear,30.5,0,0,0,185,161,synthetic
+2026-08-05,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,239,Clear,30.5,0,0,0,229,243,synthetic
+2026-08-05,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,239,Clear,30.5,0,0,0,213,180,synthetic
+2026-08-06,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,247,Cloudy,30.4,0,0,0,191,202,synthetic
+2026-08-06,Thursday,Dinner,Beef Nihari and Naan,Special,High,247,Cloudy,30.4,0,0,0,237,248,synthetic
+2026-08-06,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,247,Cloudy,30.4,0,0,0,220,172,synthetic
+2026-08-07,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,251,Clear,32.5,0,0,0,195,173,synthetic
+2026-08-07,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,251,Clear,32.5,0,0,0,240,184,synthetic
+2026-08-07,Friday,Lunch,Chicken Biryani and Raita,Special,High,251,Clear,32.5,0,0,0,223,247,synthetic
+2026-08-08,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,193,Rainy,29.5,1,0,0,150,143,synthetic
+2026-08-08,Saturday,Dinner,Chicken Qorma and Naan,Special,High,193,Rainy,29.5,1,0,0,185,211,synthetic
+2026-08-08,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,193,Rainy,29.5,1,0,0,172,162,synthetic
+2026-08-09,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,183,Clear,29.3,1,0,0,142,146,synthetic
+2026-08-09,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,183,Clear,29.3,1,0,0,175,163,synthetic
+2026-08-09,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,183,Clear,29.3,1,0,0,163,136,synthetic
+2026-08-10,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,238,Clear,26.8,0,0,0,184,170,synthetic
+2026-08-10,Monday,Dinner,Chicken Karahi and Naan,Special,High,238,Clear,26.8,0,0,0,228,240,synthetic
+2026-08-10,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,238,Clear,26.8,0,0,0,212,176,synthetic
+2026-08-11,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,247,Rainy,30.3,0,0,0,191,178,synthetic
+2026-08-11,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,247,Rainy,30.3,0,0,0,237,178,synthetic
+2026-08-11,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,247,Rainy,30.3,0,0,0,220,204,synthetic
+2026-08-12,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,246,Cloudy,30.4,0,0,0,191,158,synthetic
+2026-08-12,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,246,Cloudy,30.4,0,0,0,236,261,synthetic
+2026-08-12,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,246,Cloudy,30.4,0,0,0,219,184,synthetic
+2026-08-13,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,249,Cloudy,27.1,0,0,0,193,198,synthetic
+2026-08-13,Thursday,Dinner,Beef Nihari and Naan,Special,High,249,Cloudy,27.1,0,0,0,238,262,synthetic
+2026-08-13,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,249,Cloudy,27.1,0,0,0,221,169,synthetic
+2026-08-14,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,260,Hot,32.3,0,0,0,202,173,synthetic
+2026-08-14,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,260,Hot,32.3,0,0,0,249,186,synthetic
+2026-08-14,Friday,Lunch,Chicken Biryani and Raita,Special,High,260,Hot,32.3,0,0,0,231,256,synthetic
+2026-08-15,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,196,Hot,32.8,1,0,0,152,115,synthetic
+2026-08-15,Saturday,Dinner,Chicken Qorma and Naan,Special,High,196,Hot,32.8,1,0,0,188,182,synthetic
+2026-08-15,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,196,Hot,32.8,1,0,0,174,144,synthetic
+2026-08-16,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,196,Clear,32.6,1,0,0,152,156,synthetic
+2026-08-16,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,196,Clear,32.6,1,0,0,188,183,synthetic
+2026-08-16,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,196,Clear,32.6,1,0,0,174,149,synthetic
+2026-08-17,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,260,Clear,32.4,0,1,0,202,193,synthetic
+2026-08-17,Monday,Dinner,Chicken Karahi and Naan,Special,High,260,Clear,32.4,0,1,0,249,287,synthetic
+2026-08-17,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,260,Clear,32.4,0,1,0,231,199,synthetic
+2026-08-18,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,253,Clear,32.1,0,1,0,196,184,synthetic
+2026-08-18,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,253,Clear,32.1,0,1,0,242,193,synthetic
+2026-08-18,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,253,Clear,32.1,0,1,0,225,189,synthetic
+2026-08-19,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,260,Hot,31.2,0,1,0,202,165,synthetic
+2026-08-19,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,260,Hot,31.2,0,1,0,249,267,synthetic
+2026-08-19,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,260,Hot,31.2,0,1,0,231,196,synthetic
+2026-08-20,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,242,Hot,31.4,0,1,0,188,197,synthetic
+2026-08-20,Thursday,Dinner,Beef Nihari and Naan,Special,High,242,Hot,31.4,0,1,0,232,238,synthetic
+2026-08-20,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,242,Hot,31.4,0,1,0,215,172,synthetic
+2026-08-21,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,260,Clear,33.9,0,1,0,202,184,synthetic
+2026-08-21,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,260,Clear,33.9,0,1,0,249,209,synthetic
+2026-08-21,Friday,Lunch,Chicken Biryani and Raita,Special,High,260,Clear,33.9,0,1,0,231,276,synthetic
+2026-08-22,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,197,Cloudy,30.7,1,1,0,153,133,synthetic
+2026-08-22,Saturday,Dinner,Chicken Qorma and Naan,Special,High,197,Cloudy,30.7,1,1,0,189,215,synthetic
+2026-08-22,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,197,Cloudy,30.7,1,1,0,175,154,synthetic
+2026-08-23,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,204,Hot,32.6,1,1,0,158,167,synthetic
+2026-08-23,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,204,Hot,32.6,1,1,0,195,176,synthetic
+2026-08-23,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,204,Hot,32.6,1,1,0,181,147,synthetic
+2026-08-24,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,260,Clear,30.5,0,1,0,202,206,synthetic
+2026-08-24,Monday,Dinner,Chicken Karahi and Naan,Special,High,260,Clear,30.5,0,1,0,249,281,synthetic
+2026-08-24,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,260,Clear,30.5,0,1,0,231,208,synthetic
+2026-08-25,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,244,Hot,35.7,0,1,0,189,180,synthetic
+2026-08-25,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,244,Hot,35.7,0,1,0,234,183,synthetic
+2026-08-25,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,244,Hot,35.7,0,1,0,217,179,synthetic
+2026-08-26,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,251,Clear,33.0,0,1,0,195,171,synthetic
+2026-08-26,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,251,Clear,33.0,0,1,0,240,271,synthetic
+2026-08-26,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,251,Clear,33.0,0,1,0,223,190,synthetic
+2026-08-27,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,250,Clear,31.0,0,1,0,194,201,synthetic
+2026-08-27,Thursday,Dinner,Beef Nihari and Naan,Special,High,250,Clear,31.0,0,1,0,239,264,synthetic
+2026-08-27,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,250,Clear,31.0,0,1,0,222,181,synthetic
+2026-08-28,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,260,Rainy,30.7,0,1,0,202,202,synthetic
+2026-08-28,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,260,Rainy,30.7,0,1,0,249,220,synthetic
+2026-08-28,Friday,Lunch,Chicken Biryani and Raita,Special,High,260,Rainy,30.7,0,1,0,231,291,synthetic
+2026-08-29,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,214,Clear,27.7,1,1,0,166,142,synthetic
+2026-08-29,Saturday,Dinner,Chicken Qorma and Naan,Special,High,214,Clear,27.7,1,1,0,205,227,synthetic
+2026-08-29,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,214,Clear,27.7,1,1,0,190,170,synthetic
+2026-08-30,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,186,Rainy,29.1,1,1,0,144,148,synthetic
+2026-08-30,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,186,Rainy,29.1,1,1,0,178,169,synthetic
+2026-08-30,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,186,Rainy,29.1,1,1,0,165,145,synthetic
+2026-08-31,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,254,Clear,27.5,0,0,0,197,192,synthetic
+2026-08-31,Monday,Dinner,Chicken Karahi and Naan,Special,High,254,Clear,27.5,0,0,0,243,255,synthetic
+2026-08-31,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,254,Clear,27.5,0,0,0,226,195,synthetic
+2026-09-01,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,244,Hot,32.5,0,0,0,189,156,synthetic
+2026-09-01,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,244,Hot,32.5,0,0,0,234,166,synthetic
+2026-09-01,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,244,Hot,32.5,0,0,0,217,162,synthetic
+2026-09-02,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,238,Clear,28.1,0,0,0,184,164,synthetic
+2026-09-02,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,238,Clear,28.1,0,0,0,228,243,synthetic
+2026-09-02,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,238,Clear,28.1,0,0,0,212,168,synthetic
+2026-09-03,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,246,Cloudy,28.6,0,0,0,191,199,synthetic
+2026-09-03,Thursday,Dinner,Beef Nihari and Naan,Special,High,246,Cloudy,28.6,0,0,0,236,246,synthetic
+2026-09-03,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,246,Cloudy,28.6,0,0,0,219,162,synthetic
+2026-09-04,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,256,Clear,29.8,0,0,0,198,183,synthetic
+2026-09-04,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,256,Clear,29.8,0,0,0,245,178,synthetic
+2026-09-04,Friday,Lunch,Chicken Biryani and Raita,Special,High,256,Clear,29.8,0,0,0,228,249,synthetic
+2026-09-05,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,208,Hot,31.3,1,0,0,161,130,synthetic
+2026-09-05,Saturday,Dinner,Chicken Qorma and Naan,Special,High,208,Hot,31.3,1,0,0,199,203,synthetic
+2026-09-05,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,208,Hot,31.3,1,0,0,185,146,synthetic
+2026-09-06,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,198,Hot,33.4,1,0,0,153,145,synthetic
+2026-09-06,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,198,Hot,33.4,1,0,0,190,161,synthetic
+2026-09-06,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,198,Hot,33.4,1,0,0,176,146,synthetic
+2026-09-07,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,244,Clear,29.2,0,0,0,189,167,synthetic
+2026-09-07,Monday,Dinner,Chicken Karahi and Naan,Special,High,244,Clear,29.2,0,0,0,234,238,synthetic
+2026-09-07,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,244,Clear,29.2,0,0,0,217,165,synthetic
+2026-09-08,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,260,Clear,27.1,0,0,0,202,172,synthetic
+2026-09-08,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,260,Clear,27.1,0,0,0,249,188,synthetic
+2026-09-08,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,260,Clear,27.1,0,0,0,231,193,synthetic
+2026-09-09,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,249,Cloudy,27.5,0,0,0,193,178,synthetic
+2026-09-09,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,249,Cloudy,27.5,0,0,0,238,253,synthetic
+2026-09-09,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,249,Cloudy,27.5,0,0,0,221,177,synthetic
+2026-09-10,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,260,Hot,34.5,0,0,0,202,204,synthetic
+2026-09-10,Thursday,Dinner,Beef Nihari and Naan,Special,High,260,Hot,34.5,0,0,0,249,251,synthetic
+2026-09-10,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,260,Hot,34.5,0,0,0,231,174,synthetic
+2026-09-11,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,245,Cloudy,27.5,0,0,1,190,173,synthetic
+2026-09-11,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,245,Cloudy,27.5,0,0,1,235,206,synthetic
+2026-09-11,Friday,Lunch,Chicken Biryani and Raita,Special,High,245,Cloudy,27.5,0,0,1,218,250,synthetic
+2026-09-12,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,207,Cloudy,27.1,1,0,1,160,121,synthetic
+2026-09-12,Saturday,Dinner,Chicken Qorma and Naan,Special,High,207,Cloudy,27.1,1,0,1,198,220,synthetic
+2026-09-12,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,207,Cloudy,27.1,1,0,1,184,151,synthetic
+2026-09-13,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,190,Cloudy,23.9,1,0,0,147,136,synthetic
+2026-09-13,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,190,Cloudy,23.9,1,0,0,182,164,synthetic
+2026-09-13,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,190,Cloudy,23.9,1,0,0,169,121,synthetic
+2026-09-14,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,248,Clear,33.6,0,0,0,192,183,synthetic
+2026-09-14,Monday,Dinner,Chicken Karahi and Naan,Special,High,248,Clear,33.6,0,0,0,237,248,synthetic
+2026-09-14,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,248,Clear,33.6,0,0,0,221,172,synthetic
+2026-09-15,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,260,Rainy,27.6,0,0,0,202,189,synthetic
+2026-09-15,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,260,Rainy,27.6,0,0,0,249,200,synthetic
+2026-09-15,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,260,Rainy,27.6,0,0,0,231,209,synthetic
+2026-09-16,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,245,Clear,29.5,0,0,0,190,175,synthetic
+2026-09-16,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,245,Clear,29.5,0,0,0,235,256,synthetic
+2026-09-16,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,245,Clear,29.5,0,0,0,218,178,synthetic
+2026-09-17,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,255,Rainy,26.0,0,0,0,198,220,synthetic
+2026-09-17,Thursday,Dinner,Beef Nihari and Naan,Special,High,255,Rainy,26.0,0,0,0,244,273,synthetic
+2026-09-17,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,255,Rainy,26.0,0,0,0,227,196,synthetic
+2026-09-18,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,238,Cloudy,24.6,0,0,0,184,168,synthetic
+2026-09-18,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,238,Cloudy,24.6,0,0,0,228,184,synthetic
+2026-09-18,Friday,Lunch,Chicken Biryani and Raita,Special,High,238,Cloudy,24.6,0,0,0,212,232,synthetic
+2026-09-19,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,181,Rainy,20.8,1,0,0,140,116,synthetic
+2026-09-19,Saturday,Dinner,Chicken Qorma and Naan,Special,High,181,Rainy,20.8,1,0,0,173,194,synthetic
+2026-09-19,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,181,Rainy,20.8,1,0,0,161,144,synthetic
+2026-09-20,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,188,Cloudy,26.1,1,0,0,146,148,synthetic
+2026-09-20,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,188,Cloudy,26.1,1,0,0,180,168,synthetic
+2026-09-20,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,188,Cloudy,26.1,1,0,0,167,144,synthetic
+2026-09-21,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,253,Clear,27.9,0,0,0,196,182,synthetic
+2026-09-21,Monday,Dinner,Chicken Karahi and Naan,Special,High,253,Clear,27.9,0,0,0,242,248,synthetic
+2026-09-21,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,253,Clear,27.9,0,0,0,225,181,synthetic
+2026-09-22,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,246,Clear,23.3,0,0,0,191,168,synthetic
+2026-09-22,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,246,Clear,23.3,0,0,0,236,181,synthetic
+2026-09-22,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,246,Clear,23.3,0,0,0,219,183,synthetic
+2026-09-23,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,253,Cloudy,24.3,0,0,0,196,170,synthetic
+2026-09-23,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,253,Cloudy,24.3,0,0,0,242,258,synthetic
+2026-09-23,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,253,Cloudy,24.3,0,0,0,225,191,synthetic
+2026-09-24,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,257,Rainy,22.5,0,0,0,199,214,synthetic
+2026-09-24,Thursday,Dinner,Beef Nihari and Naan,Special,High,257,Rainy,22.5,0,0,0,246,268,synthetic
+2026-09-24,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,257,Rainy,22.5,0,0,0,229,189,synthetic
+2026-09-25,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,258,Clear,29.3,0,0,0,200,160,synthetic
+2026-09-25,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,258,Clear,29.3,0,0,0,247,188,synthetic
+2026-09-25,Friday,Lunch,Chicken Biryani and Raita,Special,High,258,Clear,29.3,0,0,0,229,246,synthetic
+2026-09-26,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,219,Rainy,23.1,1,0,0,170,139,synthetic
+2026-09-26,Saturday,Dinner,Chicken Qorma and Naan,Special,High,219,Rainy,23.1,1,0,0,210,238,synthetic
+2026-09-26,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,219,Rainy,23.1,1,0,0,195,167,synthetic
+2026-09-27,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,217,Cloudy,29.7,1,0,0,168,155,synthetic
+2026-09-27,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,217,Cloudy,29.7,1,0,0,208,189,synthetic
+2026-09-27,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,217,Cloudy,29.7,1,0,0,193,152,synthetic
+2026-09-28,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,237,Clear,24.2,0,0,0,184,176,synthetic
+2026-09-28,Monday,Dinner,Chicken Karahi and Naan,Special,High,237,Clear,24.2,0,0,0,227,247,synthetic
+2026-09-28,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,237,Clear,24.2,0,0,0,211,170,synthetic
+2026-09-29,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,260,Clear,23.8,0,0,0,202,181,synthetic
+2026-09-29,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,260,Clear,23.8,0,0,0,249,194,synthetic
+2026-09-29,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,260,Clear,23.8,0,0,0,231,180,synthetic
+2026-09-30,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,260,Clear,22.6,0,0,0,202,172,synthetic
+2026-09-30,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,260,Clear,22.6,0,0,0,249,266,synthetic
+2026-09-30,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,260,Clear,22.6,0,0,0,231,182,synthetic
+2026-10-01,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,251,Clear,25.7,0,0,0,195,205,synthetic
+2026-10-01,Thursday,Dinner,Beef Nihari and Naan,Special,High,251,Clear,25.7,0,0,0,240,249,synthetic
+2026-10-01,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,251,Clear,25.7,0,0,0,223,173,synthetic
+2026-10-02,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,260,Clear,26.1,0,0,0,202,170,synthetic
+2026-10-02,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,260,Clear,26.1,0,0,0,249,201,synthetic
+2026-10-02,Friday,Lunch,Chicken Biryani and Raita,Special,High,260,Clear,26.1,0,0,0,231,240,synthetic
+2026-10-03,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,180,Hot,31.1,1,0,0,140,108,synthetic
+2026-10-03,Saturday,Dinner,Chicken Qorma and Naan,Special,High,180,Hot,31.1,1,0,0,172,173,synthetic
+2026-10-03,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,180,Hot,31.1,1,0,0,160,125,synthetic
+2026-10-04,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,205,Rainy,21.8,1,0,0,159,153,synthetic
+2026-10-04,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,205,Rainy,21.8,1,0,0,196,205,synthetic
+2026-10-04,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,205,Rainy,21.8,1,0,0,182,166,synthetic
+2026-10-05,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,260,Cloudy,24.9,0,0,0,202,180,synthetic
+2026-10-05,Monday,Dinner,Chicken Karahi and Naan,Special,High,260,Cloudy,24.9,0,0,0,249,262,synthetic
+2026-10-05,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,260,Cloudy,24.9,0,0,0,231,194,synthetic
+2026-10-06,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,260,Rainy,28.9,0,0,0,202,180,synthetic
+2026-10-06,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,260,Rainy,28.9,0,0,0,249,207,synthetic
+2026-10-06,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,260,Rainy,28.9,0,0,0,231,208,synthetic
+2026-10-07,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,253,Cloudy,22.0,0,0,0,196,163,synthetic
+2026-10-07,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,253,Cloudy,22.0,0,0,0,242,251,synthetic
+2026-10-07,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,253,Cloudy,22.0,0,0,0,225,187,synthetic
+2026-10-08,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,240,Cloudy,23.1,0,0,0,186,201,synthetic
+2026-10-08,Thursday,Dinner,Beef Nihari and Naan,Special,High,240,Cloudy,23.1,0,0,0,230,227,synthetic
+2026-10-08,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,240,Cloudy,23.1,0,0,0,213,162,synthetic
+2026-10-09,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,243,Cloudy,25.8,0,0,0,188,172,synthetic
+2026-10-09,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,243,Cloudy,25.8,0,0,0,233,196,synthetic
+2026-10-09,Friday,Lunch,Chicken Biryani and Raita,Special,High,243,Cloudy,25.8,0,0,0,216,243,synthetic
+2026-10-10,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,208,Clear,24.7,1,0,0,161,136,synthetic
+2026-10-10,Saturday,Dinner,Chicken Qorma and Naan,Special,High,208,Clear,24.7,1,0,0,199,206,synthetic
+2026-10-10,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,208,Clear,24.7,1,0,0,185,161,synthetic
+2026-10-11,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,215,Clear,22.5,1,0,0,167,160,synthetic
+2026-10-11,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,215,Clear,22.5,1,0,0,206,190,synthetic
+2026-10-11,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,215,Clear,22.5,1,0,0,191,155,synthetic
+2026-10-12,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,234,Rainy,22.8,0,0,0,181,173,synthetic
+2026-10-12,Monday,Dinner,Chicken Karahi and Naan,Special,High,234,Rainy,22.8,0,0,0,224,237,synthetic
+2026-10-12,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,234,Rainy,22.8,0,0,0,208,179,synthetic
+2026-10-13,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,260,Clear,20.8,0,0,0,202,176,synthetic
+2026-10-13,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,260,Clear,20.8,0,0,0,249,191,synthetic
+2026-10-13,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,260,Clear,20.8,0,0,0,231,184,synthetic
+2026-10-14,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,260,Cloudy,25.7,0,0,0,202,177,synthetic
+2026-10-14,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,260,Cloudy,25.7,0,0,0,249,264,synthetic
+2026-10-14,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,260,Cloudy,25.7,0,0,0,231,197,synthetic
+2026-10-15,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,255,Cloudy,24.7,0,0,0,198,202,synthetic
+2026-10-15,Thursday,Dinner,Beef Nihari and Naan,Special,High,255,Cloudy,24.7,0,0,0,244,264,synthetic
+2026-10-15,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,255,Cloudy,24.7,0,0,0,227,165,synthetic
+2026-10-16,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,260,Cloudy,21.9,0,0,0,202,164,synthetic
+2026-10-16,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,260,Cloudy,21.9,0,0,0,249,187,synthetic
+2026-10-16,Friday,Lunch,Chicken Biryani and Raita,Special,High,260,Cloudy,21.9,0,0,0,231,248,synthetic
+2026-10-17,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,189,Clear,26.3,1,0,0,147,113,synthetic
+2026-10-17,Saturday,Dinner,Chicken Qorma and Naan,Special,High,189,Clear,26.3,1,0,0,181,191,synthetic
+2026-10-17,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,189,Clear,26.3,1,0,0,168,141,synthetic
+2026-10-18,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,204,Rainy,23.8,1,0,0,158,163,synthetic
+2026-10-18,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,204,Rainy,23.8,1,0,0,195,196,synthetic
+2026-10-18,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,204,Rainy,23.8,1,0,0,181,165,synthetic
+2026-10-19,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,260,Cloudy,18.3,0,0,1,202,184,synthetic
+2026-10-19,Monday,Dinner,Chicken Karahi and Naan,Special,High,260,Cloudy,18.3,0,0,1,249,287,synthetic
+2026-10-19,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,260,Cloudy,18.3,0,0,1,231,180,synthetic
+2026-10-20,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,254,Cloudy,24.5,0,0,0,197,170,synthetic
+2026-10-20,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,254,Cloudy,24.5,0,0,0,243,186,synthetic
+2026-10-20,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,254,Cloudy,24.5,0,0,0,226,188,synthetic
+2026-10-21,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,260,Clear,19.5,0,0,0,202,171,synthetic
+2026-10-21,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,260,Clear,19.5,0,0,0,249,266,synthetic
+2026-10-21,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,260,Clear,19.5,0,0,0,231,196,synthetic
+2026-10-22,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,260,Clear,22.9,0,0,0,202,216,synthetic
+2026-10-22,Thursday,Dinner,Beef Nihari and Naan,Special,High,260,Clear,22.9,0,0,0,249,250,synthetic
+2026-10-22,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,260,Clear,22.9,0,0,0,231,180,synthetic
+2026-10-23,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,260,Clear,21.9,0,0,0,202,188,synthetic
+2026-10-23,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,260,Clear,21.9,0,0,0,249,193,synthetic
+2026-10-23,Friday,Lunch,Chicken Biryani and Raita,Special,High,260,Clear,21.9,0,0,0,231,264,synthetic
+2026-10-24,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,203,Rainy,24.9,1,0,0,157,128,synthetic
+2026-10-24,Saturday,Dinner,Chicken Qorma and Naan,Special,High,203,Rainy,24.9,1,0,0,194,219,synthetic
+2026-10-24,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,203,Rainy,24.9,1,0,0,181,162,synthetic
+2026-10-25,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,201,Rainy,18.1,1,0,0,156,172,synthetic
+2026-10-25,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,201,Rainy,18.1,1,0,0,192,188,synthetic
+2026-10-25,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,201,Rainy,18.1,1,0,0,179,164,synthetic
+2026-10-26,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,248,Clear,21.9,0,0,0,192,179,synthetic
+2026-10-26,Monday,Dinner,Chicken Karahi and Naan,Special,High,248,Clear,21.9,0,0,0,237,242,synthetic
+2026-10-26,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,248,Clear,21.9,0,0,0,221,177,synthetic
+2026-10-27,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,257,Clear,22.4,0,0,0,199,182,synthetic
+2026-10-27,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,257,Clear,22.4,0,0,0,246,195,synthetic
+2026-10-27,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,257,Clear,22.4,0,0,0,229,195,synthetic
+2026-10-28,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,260,Clear,21.0,0,0,0,202,179,synthetic
+2026-10-28,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,260,Clear,21.0,0,0,0,249,269,synthetic
+2026-10-28,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,260,Clear,21.0,0,0,0,231,199,synthetic
+2026-10-29,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,260,Clear,20.4,0,0,0,202,211,synthetic
+2026-10-29,Thursday,Dinner,Beef Nihari and Naan,Special,High,260,Clear,20.4,0,0,0,249,263,synthetic
+2026-10-29,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,260,Clear,20.4,0,0,0,231,174,synthetic
+2026-10-30,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,260,Rainy,19.4,0,0,1,202,183,synthetic
+2026-10-30,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,260,Rainy,19.4,0,0,1,249,228,synthetic
+2026-10-30,Friday,Lunch,Chicken Biryani and Raita,Special,High,260,Rainy,19.4,0,0,1,231,275,synthetic
+2026-10-31,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,190,Cloudy,17.6,1,0,0,147,108,synthetic
+2026-10-31,Saturday,Dinner,Chicken Qorma and Naan,Special,High,190,Cloudy,17.6,1,0,0,182,193,synthetic
+2026-10-31,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,190,Cloudy,17.6,1,0,0,169,129,synthetic
+2026-11-01,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,175,Clear,20.4,1,0,0,136,135,synthetic
+2026-11-01,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,175,Clear,20.4,1,0,0,168,146,synthetic
+2026-11-01,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,175,Clear,20.4,1,0,0,156,138,synthetic
+2026-11-02,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,256,Clear,19.2,0,0,0,198,196,synthetic
+2026-11-02,Monday,Dinner,Chicken Karahi and Naan,Special,High,256,Clear,19.2,0,0,0,245,256,synthetic
+2026-11-02,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,256,Clear,19.2,0,0,0,228,200,synthetic
+2026-11-03,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,258,Clear,24.8,0,0,0,200,177,synthetic
+2026-11-03,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,258,Clear,24.8,0,0,0,247,210,synthetic
+2026-11-03,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,258,Clear,24.8,0,0,0,229,192,synthetic
+2026-11-04,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,256,Clear,22.0,0,0,0,198,171,synthetic
+2026-11-04,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,256,Clear,22.0,0,0,0,245,258,synthetic
+2026-11-04,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,256,Clear,22.0,0,0,0,228,194,synthetic
+2026-11-05,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,260,Rainy,20.4,0,0,0,202,225,synthetic
+2026-11-05,Thursday,Dinner,Beef Nihari and Naan,Special,High,260,Rainy,20.4,0,0,0,249,285,synthetic
+2026-11-05,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,260,Rainy,20.4,0,0,0,231,177,synthetic
+2026-11-06,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,259,Rainy,17.1,0,0,0,201,185,synthetic
+2026-11-06,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,259,Rainy,17.1,0,0,0,248,209,synthetic
+2026-11-06,Friday,Lunch,Chicken Biryani and Raita,Special,High,259,Rainy,17.1,0,0,0,230,268,synthetic
+2026-11-07,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,202,Clear,16.1,1,0,0,157,130,synthetic
+2026-11-07,Saturday,Dinner,Chicken Qorma and Naan,Special,High,202,Clear,16.1,1,0,0,193,208,synthetic
+2026-11-07,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,202,Clear,16.1,1,0,0,180,142,synthetic
+2026-11-08,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,203,Cloudy,19.5,1,0,1,157,154,synthetic
+2026-11-08,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,203,Cloudy,19.5,1,0,1,194,201,synthetic
+2026-11-08,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,203,Cloudy,19.5,1,0,1,181,150,synthetic
+2026-11-09,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,248,Clear,19.7,0,0,0,192,173,synthetic
+2026-11-09,Monday,Dinner,Chicken Karahi and Naan,Special,High,248,Clear,19.7,0,0,0,237,258,synthetic
+2026-11-09,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,248,Clear,19.7,0,0,0,221,184,synthetic
+2026-11-10,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,243,Rainy,18.0,0,0,0,188,169,synthetic
+2026-11-10,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,243,Rainy,18.0,0,0,0,233,188,synthetic
+2026-11-10,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,243,Rainy,18.0,0,0,0,216,187,synthetic
+2026-11-11,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,253,Clear,19.0,0,0,0,196,166,synthetic
+2026-11-11,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,253,Clear,19.0,0,0,0,242,245,synthetic
+2026-11-11,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,253,Clear,19.0,0,0,0,225,189,synthetic
+2026-11-12,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,260,Clear,19.7,0,0,0,202,208,synthetic
+2026-11-12,Thursday,Dinner,Beef Nihari and Naan,Special,High,260,Clear,19.7,0,0,0,249,260,synthetic
+2026-11-12,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,260,Clear,19.7,0,0,0,231,191,synthetic
+2026-11-13,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,253,Clear,15.4,0,0,0,196,175,synthetic
+2026-11-13,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,253,Clear,15.4,0,0,0,242,182,synthetic
+2026-11-13,Friday,Lunch,Chicken Biryani and Raita,Special,High,253,Clear,15.4,0,0,0,225,252,synthetic
+2026-11-14,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,194,Clear,21.0,1,0,0,150,127,synthetic
+2026-11-14,Saturday,Dinner,Chicken Qorma and Naan,Special,High,194,Clear,21.0,1,0,0,186,183,synthetic
+2026-11-14,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,194,Clear,21.0,1,0,0,173,151,synthetic
+2026-11-15,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,208,Clear,17.6,1,1,0,161,166,synthetic
+2026-11-15,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,208,Clear,17.6,1,1,0,199,192,synthetic
+2026-11-15,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,208,Clear,17.6,1,1,0,185,174,synthetic
+2026-11-16,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,260,Cloudy,19.3,0,1,0,202,205,synthetic
+2026-11-16,Monday,Dinner,Chicken Karahi and Naan,Special,High,260,Cloudy,19.3,0,1,0,249,291,synthetic
+2026-11-16,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,260,Cloudy,19.3,0,1,0,231,212,synthetic
+2026-11-17,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,260,Cloudy,18.9,0,1,0,202,196,synthetic
+2026-11-17,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,260,Cloudy,18.9,0,1,0,249,206,synthetic
+2026-11-17,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,260,Cloudy,18.9,0,1,0,231,210,synthetic
+2026-11-18,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,260,Clear,20.2,0,1,0,202,185,synthetic
+2026-11-18,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,260,Clear,20.2,0,1,0,249,258,synthetic
+2026-11-18,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,260,Clear,20.2,0,1,0,231,204,synthetic
+2026-11-19,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,260,Clear,18.8,0,1,0,202,228,synthetic
+2026-11-19,Thursday,Dinner,Beef Nihari and Naan,Special,High,260,Clear,18.8,0,1,0,249,273,synthetic
+2026-11-19,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,260,Clear,18.8,0,1,0,231,180,synthetic
+2026-11-20,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,260,Clear,21.1,0,1,0,202,190,synthetic
+2026-11-20,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,260,Clear,21.1,0,1,0,249,203,synthetic
+2026-11-20,Friday,Lunch,Chicken Biryani and Raita,Special,High,260,Clear,21.1,0,1,0,231,281,synthetic
+2026-11-21,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,200,Cloudy,15.1,1,1,0,155,135,synthetic
+2026-11-21,Saturday,Dinner,Chicken Qorma and Naan,Special,High,200,Cloudy,15.1,1,1,0,192,222,synthetic
+2026-11-21,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,200,Cloudy,15.1,1,1,0,178,152,synthetic
+2026-11-22,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,216,Clear,17.5,1,1,0,167,178,synthetic
+2026-11-22,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,216,Clear,17.5,1,1,0,207,193,synthetic
+2026-11-22,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,216,Clear,17.5,1,1,0,192,161,synthetic
+2026-11-23,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,260,Clear,20.1,0,1,0,202,204,synthetic
+2026-11-23,Monday,Dinner,Chicken Karahi and Naan,Special,High,260,Clear,20.1,0,1,0,249,279,synthetic
+2026-11-23,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,260,Clear,20.1,0,1,0,231,192,synthetic
+2026-11-24,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,260,Cloudy,19.1,0,1,0,202,193,synthetic
+2026-11-24,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,260,Cloudy,19.1,0,1,0,249,201,synthetic
+2026-11-24,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,260,Cloudy,19.1,0,1,0,231,202,synthetic
+2026-11-25,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,260,Clear,19.3,0,1,0,202,187,synthetic
+2026-11-25,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,260,Clear,19.3,0,1,0,249,282,synthetic
+2026-11-25,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,260,Clear,19.3,0,1,0,231,204,synthetic
+2026-11-26,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,260,Clear,17.3,0,1,1,202,220,synthetic
+2026-11-26,Thursday,Dinner,Beef Nihari and Naan,Special,High,260,Clear,17.3,0,1,1,249,299,synthetic
+2026-11-26,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,260,Clear,17.3,0,1,1,231,185,synthetic
+2026-11-27,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,260,Rainy,16.9,0,1,0,202,194,synthetic
+2026-11-27,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,260,Rainy,16.9,0,1,0,249,219,synthetic
+2026-11-27,Friday,Lunch,Chicken Biryani and Raita,Special,High,260,Rainy,16.9,0,1,0,231,295,synthetic
+2026-11-28,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,198,Clear,13.7,1,1,0,153,127,synthetic
+2026-11-28,Saturday,Dinner,Chicken Qorma and Naan,Special,High,198,Clear,13.7,1,1,0,190,212,synthetic
+2026-11-28,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,198,Clear,13.7,1,1,0,176,147,synthetic
+2026-11-29,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,211,Rainy,16.0,1,0,0,164,170,synthetic
+2026-11-29,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,211,Rainy,16.0,1,0,0,202,200,synthetic
+2026-11-29,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,211,Rainy,16.0,1,0,0,188,168,synthetic
+2026-11-30,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,241,Clear,18.1,0,0,0,187,176,synthetic
+2026-11-30,Monday,Dinner,Chicken Karahi and Naan,Special,High,241,Clear,18.1,0,0,0,231,249,synthetic
+2026-11-30,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,241,Clear,18.1,0,0,0,214,177,synthetic
+2026-12-01,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,260,Clear,19.4,0,0,0,202,174,synthetic
+2026-12-01,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,260,Clear,19.4,0,0,0,249,197,synthetic
+2026-12-01,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,260,Clear,19.4,0,0,0,231,191,synthetic
+2026-12-02,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,253,Clear,14.9,0,0,0,196,178,synthetic
+2026-12-02,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,253,Clear,14.9,0,0,0,242,255,synthetic
+2026-12-02,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,253,Clear,14.9,0,0,0,225,190,synthetic
+2026-12-03,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,260,Clear,14.3,0,0,0,202,206,synthetic
+2026-12-03,Thursday,Dinner,Beef Nihari and Naan,Special,High,260,Clear,14.3,0,0,0,249,254,synthetic
+2026-12-03,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,260,Clear,14.3,0,0,0,231,180,synthetic
+2026-12-04,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,249,Clear,15.6,0,0,0,193,179,synthetic
+2026-12-04,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,249,Clear,15.6,0,0,0,238,186,synthetic
+2026-12-04,Friday,Lunch,Chicken Biryani and Raita,Special,High,249,Clear,15.6,0,0,0,221,245,synthetic
+2026-12-05,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,220,Clear,16.3,1,0,0,171,137,synthetic
+2026-12-05,Saturday,Dinner,Chicken Qorma and Naan,Special,High,220,Clear,16.3,1,0,0,211,217,synthetic
+2026-12-05,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,220,Clear,16.3,1,0,0,196,169,synthetic
+2026-12-06,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,220,Clear,15.8,1,0,0,171,166,synthetic
+2026-12-06,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,220,Clear,15.8,1,0,0,211,185,synthetic
+2026-12-06,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,220,Clear,15.8,1,0,0,196,160,synthetic
+2026-12-07,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,260,Cloudy,15.3,0,0,0,202,200,synthetic
+2026-12-07,Monday,Dinner,Chicken Karahi and Naan,Special,High,260,Cloudy,15.3,0,0,0,249,261,synthetic
+2026-12-07,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,260,Cloudy,15.3,0,0,0,231,211,synthetic
+2026-12-08,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,260,Rainy,19.3,0,0,0,202,190,synthetic
+2026-12-08,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,260,Rainy,19.3,0,0,0,249,205,synthetic
+2026-12-08,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,260,Rainy,19.3,0,0,0,231,205,synthetic
+2026-12-09,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,248,Rainy,14.6,0,0,0,192,181,synthetic
+2026-12-09,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,248,Rainy,14.6,0,0,0,237,264,synthetic
+2026-12-09,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,248,Rainy,14.6,0,0,0,221,193,synthetic
+2026-12-10,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,257,Clear,15.6,0,0,0,199,217,synthetic
+2026-12-10,Thursday,Dinner,Beef Nihari and Naan,Special,High,257,Clear,15.6,0,0,0,246,262,synthetic
+2026-12-10,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,257,Clear,15.6,0,0,0,229,186,synthetic
+2026-12-11,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,260,Clear,17.9,0,0,0,202,181,synthetic
+2026-12-11,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,260,Clear,17.9,0,0,0,249,184,synthetic
+2026-12-11,Friday,Lunch,Chicken Biryani and Raita,Special,High,260,Clear,17.9,0,0,0,231,259,synthetic
+2026-12-12,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,219,Clear,17.1,1,0,0,170,145,synthetic
+2026-12-12,Saturday,Dinner,Chicken Qorma and Naan,Special,High,219,Clear,17.1,1,0,0,210,219,synthetic
+2026-12-12,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,219,Clear,17.1,1,0,0,195,170,synthetic
+2026-12-13,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,207,Cloudy,12.4,1,0,0,160,166,synthetic
+2026-12-13,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,207,Cloudy,12.4,1,0,0,198,185,synthetic
+2026-12-13,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,207,Cloudy,12.4,1,0,0,184,151,synthetic
+2026-12-14,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,260,Rainy,12.8,0,0,0,202,194,synthetic
+2026-12-14,Monday,Dinner,Chicken Karahi and Naan,Special,High,260,Rainy,12.8,0,0,0,249,279,synthetic
+2026-12-14,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,260,Rainy,12.8,0,0,0,231,203,synthetic
+2026-12-15,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,260,Cloudy,14.5,0,0,0,202,166,synthetic
+2026-12-15,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,260,Cloudy,14.5,0,0,0,249,191,synthetic
+2026-12-15,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,260,Cloudy,14.5,0,0,0,231,187,synthetic
+2026-12-16,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,260,Rainy,13.4,0,0,0,202,194,synthetic
+2026-12-16,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,260,Rainy,13.4,0,0,0,249,281,synthetic
+2026-12-16,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,260,Rainy,13.4,0,0,0,231,205,synthetic
+2026-12-17,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,241,Clear,14.8,0,0,0,187,183,synthetic
+2026-12-17,Thursday,Dinner,Beef Nihari and Naan,Special,High,241,Clear,14.8,0,0,0,231,243,synthetic
+2026-12-17,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,241,Clear,14.8,0,0,0,214,161,synthetic
+2026-12-18,Friday,Breakfast,Omelette and Toast with Tea,Standard,Medium,260,Rainy,16.7,0,0,0,202,192,synthetic
+2026-12-18,Friday,Dinner,Daal Chana and Roti,Vegetarian,Low,260,Rainy,16.7,0,0,0,249,206,synthetic
+2026-12-18,Friday,Lunch,Chicken Biryani and Raita,Special,High,260,Rainy,16.7,0,0,0,231,280,synthetic
+2026-12-19,Saturday,Breakfast,Aloo Paratha and Chai,Vegetarian,High,201,Rainy,17.3,1,0,0,156,139,synthetic
+2026-12-19,Saturday,Dinner,Chicken Qorma and Naan,Special,High,201,Rainy,17.3,1,0,0,192,217,synthetic
+2026-12-19,Saturday,Lunch,Kadhi Pakora and Rice,Vegetarian,Medium,201,Rainy,17.3,1,0,0,179,159,synthetic
+2026-12-20,Sunday,Breakfast,Halwa Puri and Lassi,Special,High,195,Cloudy,18.5,1,0,0,151,147,synthetic
+2026-12-20,Sunday,Dinner,Grilled Chicken and Roti with Salad,Protein,Medium,195,Cloudy,18.5,1,0,0,187,162,synthetic
+2026-12-20,Sunday,Lunch,Peas Pulao and Raita,Vegetarian,Medium,195,Cloudy,18.5,1,0,0,173,143,synthetic
+2026-12-21,Monday,Breakfast,Paratha and Omelette with Tea,Standard,High,260,Clear,12.3,0,0,1,202,186,synthetic
+2026-12-21,Monday,Dinner,Chicken Karahi and Naan,Special,High,260,Clear,12.3,0,0,1,249,276,synthetic
+2026-12-21,Monday,Lunch,Daal Mash and Roti with Salad,Vegetarian,Medium,260,Clear,12.3,0,0,1,231,188,synthetic
+2026-12-22,Tuesday,Breakfast,Aloo Paratha and Yogurt with Tea,Vegetarian,High,260,Clear,9.9,0,0,0,202,167,synthetic
+2026-12-22,Tuesday,Dinner,Mixed Vegetable Curry and Roti,Vegetarian,Low,260,Clear,9.9,0,0,0,249,192,synthetic
+2026-12-22,Tuesday,Lunch,Rajma Chawal with Pickle,Vegetarian,Medium,260,Clear,9.9,0,0,0,231,186,synthetic
+2026-12-23,Wednesday,Breakfast,Bread Toast and Boiled Eggs with Tea,Standard,Medium,260,Cloudy,15.5,0,0,0,202,173,synthetic
+2026-12-23,Wednesday,Dinner,Chicken Pulao and Raita,Special,High,260,Cloudy,15.5,0,0,0,249,264,synthetic
+2026-12-23,Wednesday,Lunch,Chana Masala and Rice,Vegetarian,Medium,260,Cloudy,15.5,0,0,0,231,197,synthetic
+2026-12-24,Thursday,Breakfast,Halwa Puri and Chana with Tea,Special,High,260,Clear,11.1,0,0,0,202,211,synthetic
+2026-12-24,Thursday,Dinner,Beef Nihari and Naan,Special,High,260,Clear,11.1,0,0,0,249,268,synthetic
+2026-12-24,Thursday,Lunch,Yellow Daal Tadka and Roti,Vegetarian,Low,260,Clear,11.1,0,0,0,231,187,synthetic
