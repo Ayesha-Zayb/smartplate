@@ -19,12 +19,20 @@ from pages.ui_components import BRAND_MARK_SVG
 from pages.waste_insights import render_waste_insights
 from src.config import DEFAULT_SAFETY_MARGIN_PCT, STYLES_PATH
 from src.predict import artifacts_exist, load_metadata
+from src.train import train_and_persist_models
 
 st.set_page_config(
     page_title="SmartPlate — Food Demand Intelligence",
     layout="wide",
     initial_sidebar_state="expanded",
 )
+
+
+@st.cache_resource(show_spinner="Initializing SmartPlate forecasting models...")
+def _ensure_models_ready() -> None:
+    """Train initial demonstration models automatically on a fresh clone/cloud deploy."""
+    if not artifacts_exist():
+        train_and_persist_models(df=None, data_source_label="synthetic")
 
 
 def _inject_styles() -> None:
@@ -108,6 +116,7 @@ def _render_sidebar(current_page: str) -> None:
 
 def main() -> None:
     _inject_styles()
+    _ensure_models_ready()
 
     if "current_page" not in st.session_state:
         st.session_state["current_page"] = "Home"
