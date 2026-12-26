@@ -1,0 +1,481 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#183c30">
+    <title>SmartPlate | Cafeteria Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="app-shell">
+
+    <aside class="sidebar">
+        <a href="/" class="brand">
+            <span class="brand-mark">S</span>
+            <span>
+                <strong>SmartPlate</strong>
+                <small>FOOD INTELLIGENCE</small>
+            </span>
+        </a>
+
+        <div class="sidebar-label">WORKSPACE</div>
+        <nav class="sidebar-nav">
+            <a href="#overview" class="nav-link active"><span>01</span> Overview</a>
+            <a href="#forecast" class="nav-link"><span>02</span> Demand forecast</a>
+            <a href="#menu-planner" class="nav-link"><span>03</span> Daily menu</a>
+            <a href="#records" class="nav-link"><span>04</span> Cafeteria records</a>
+            <a href="#analytics" class="nav-link"><span>05</span> Analytics</a>
+            <a href="#model" class="nav-link"><span>06</span> ML performance</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-status">
+                <span class="status-dot"></span>
+                <div>
+                    <strong>System ready</strong>
+                    <small>Forecasting workspace</small>
+                </div>
+            </div>
+            <p>Plan smarter. Prepare better. Waste less.</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <span class="eyebrow">UNIVERSITY CAFETERIA MANAGEMENT</span>
+                <h1>Food demand intelligence</h1>
+            </div>
+            <div class="topbar-right">
+                <span class="live-indicator"><span></span> Dashboard active</span>
+                <div class="profile-avatar">SP</div>
+            </div>
+        </header>
+
+        <!-- OVERVIEW -->
+        <section id="overview" class="page-section">
+            <div class="hero-panel">
+                <div class="hero-copy">
+                    <span class="hero-tag">SMARTER CAFETERIA OPERATIONS</span>
+                    <h2>Every meal planned.<br><em>Less food wasted.</em></h2>
+                    <p>Use machine learning to estimate meal demand, organize daily menus and understand cafeteria food patterns.</p>
+                    <a href="#forecast" class="primary-link">Create a demand forecast <span>↗</span></a>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image"></div>
+                    <div class="hero-floating-card floating-top">
+                        <span class="floating-icon">01</span>
+                        <div><strong>Predict</strong><small>Estimate meal demand</small></div>
+                    </div>
+                    <div class="hero-floating-card floating-bottom">
+                        <span class="floating-icon">02</span>
+                        <div><strong>Reduce waste</strong><small>Plan preparation quantities</small></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">AT A GLANCE</span>
+                    <h2>Your cafeteria overview</h2>
+                </div>
+                <span class="muted-label">Model and dataset summary</span>
+            </div>
+
+            <div class="stats-grid">
+                <article class="stat-card stat-green">
+                    <span class="stat-label">Selected ML model</span>
+                    <strong id="overview-model">Loading...</strong>
+                    <small>Best-performing validation model</small>
+                </article>
+                <article class="stat-card stat-peach">
+                    <span class="stat-label">Test R² score</span>
+                    <strong id="overview-r2">—</strong>
+                    <small>Evaluation on held-out synthetic data</small>
+                </article>
+                <article class="stat-card stat-lilac">
+                    <span class="stat-label">Synthetic records</span>
+                    <strong id="overview-records">—</strong>
+                    <small>Generated cafeteria observations</small>
+                </article>
+                <article class="stat-card stat-yellow">
+                    <span class="stat-label">Actual records</span>
+                    <strong id="overview-actual">0</strong>
+                    <small>Records entered by cafeteria staff</small>
+                </article>
+            </div>
+
+            <div class="info-strip">
+                <span class="info-icon">i</span>
+                <p><strong>About the data:</strong> The initial model is trained on a synthetic university cafeteria dataset. Its test results describe performance on held-out synthetic records, not verified real-world cafeteria performance.</p>
+            </div>
+        </section>
+
+        <!-- FORECAST -->
+        <section id="forecast" class="page-section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">MACHINE LEARNING</span>
+                    <h2>Demand forecast</h2>
+                    <p>Estimate how many meals your cafeteria should prepare.</p>
+                </div>
+                <span class="section-number">01 / FORECAST</span>
+            </div>
+
+            <div class="content-grid forecast-layout">
+                <div class="panel">
+                    <div class="panel-heading">
+                        <div>
+                            <span class="eyebrow">FORECAST INPUTS</span>
+                            <h3>Plan a meal service</h3>
+                        </div>
+                        <span class="panel-step">01</span>
+                    </div>
+
+                    <form id="prediction-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="day">Day of the week</label>
+                                <select id="day" required>
+                                    <option>Monday</option>
+                                    <option>Tuesday</option>
+                                    <option>Wednesday</option>
+                                    <option>Thursday</option>
+                                    <option>Friday</option>
+                                    <option>Saturday</option>
+                                    <option>Sunday</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="meal">Meal service</label>
+                                <select id="meal" required>
+                                    <option>Breakfast</option>
+                                    <option selected>Lunch</option>
+                                    <option>Dinner</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="attendance">Expected student attendance</label>
+                                <input type="number" id="attendance" min="1" max="10000" value="250" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="menu-count">Number of selected dishes</label>
+                                <input type="number" id="menu-count" min="1" max="30" value="1" readonly required>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="prepared">Meals you plan to prepare</label>
+                                <input type="number" id="prepared" min="0" max="10000" value="250" required>
+                                <small>Used to compare your planned quantity with predicted demand.</small>
+                            </div>
+                        </div>
+
+                        <div class="selected-menu-summary">
+                            <div>
+                                <span class="eyebrow">YOUR SELECTED MENU</span>
+                                <strong id="selected-menu-items">No dishes selected yet</strong>
+                            </div>
+                            <button type="button" id="clear-menu" class="text-button">Clear selection</button>
+                        </div>
+
+                        <button type="submit" id="predict-button" class="primary-button">
+                            Generate demand forecast <span>→</span>
+                        </button>
+                        <p id="prediction-message" class="form-message" aria-live="polite"></p>
+                    </form>
+                </div>
+
+                <div class="panel result-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <span class="eyebrow">FORECAST OUTPUT</span>
+                            <h3>Preparation recommendation</h3>
+                        </div>
+                        <span class="result-symbol">↗</span>
+                    </div>
+
+                    <div id="empty-result" class="empty-result">
+                        <div class="empty-illustration">SP</div>
+                        <h4>Your forecast will appear here</h4>
+                        <p>Choose a meal service, enter expected attendance and generate a prediction.</p>
+                    </div>
+
+                    <div id="prediction-result" class="prediction-result hidden">
+                        <span class="eyebrow">PREDICTED MEALS REQUIRED</span>
+                        <div class="prediction-number" id="predicted-meals">—</div>
+                        <p>Estimated meals students may require.</p>
+
+                        <div class="result-breakdown">
+                            <div><span>Planned preparation</span><strong id="result-prepared">—</strong></div>
+                            <div><span>Potential surplus</span><strong id="result-surplus">—</strong></div>
+                            <div><span>Potential shortage</span><strong id="result-shortage">—</strong></div>
+                        </div>
+                        <div id="result-insight" class="result-insight"></div>
+                    </div>
+                    <div class="result-footer">Powered by the trained SmartPlate regression model.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MENU PLANNER -->
+        <section id="menu-planner" class="page-section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">CAFETERIA MENU PLANNER</span>
+                    <h2>What's cooking today?</h2>
+                    <p>Select the dishes available for each meal service.</p>
+                </div>
+                <span class="section-number">02 / MENU</span>
+            </div>
+
+            <div class="menu-intro">
+                <div>
+                    <h3>Build your daily menu</h3>
+                    <p>Breakfast, lunch and dinner have their own menus. Select the dishes your cafeteria plans to serve.</p>
+                </div>
+                <div class="menu-selection-count">
+                    <strong id="menu-selected-count">0</strong>
+                    <span>dishes selected</span>
+                </div>
+            </div>
+
+            <div class="meal-tabs" role="tablist" aria-label="Choose meal service">
+                <button type="button" class="meal-tab active" data-meal-tab="Breakfast" role="tab" aria-selected="true">
+                    <span class="meal-tab-icon">B</span>
+                    <span><strong>Breakfast</strong><small>Morning service</small></span>
+                </button>
+                <button type="button" class="meal-tab" data-meal-tab="Lunch" role="tab" aria-selected="false">
+                    <span class="meal-tab-icon">L</span>
+                    <span><strong>Lunch</strong><small>Afternoon service</small></span>
+                </button>
+                <button type="button" class="meal-tab" data-meal-tab="Dinner" role="tab" aria-selected="false">
+                    <span class="meal-tab-icon">D</span>
+                    <span><strong>Dinner</strong><small>Evening service</small></span>
+                </button>
+            </div>
+
+            <div class="menu-panel active" data-meal-panel="Breakfast">
+                <div class="menu-panel-heading">
+                    <div><span class="eyebrow">MORNING MENU</span><h3>Breakfast selection</h3></div>
+                    <span>Available dishes</span>
+                </div>
+                <div class="menu-grid">
+                    <article class="food-card" data-food="Aloo Paratha" data-meal="Breakfast">
+                        <div class="food-image food-paratha"><span class="food-category">POPULAR</span></div>
+                        <div class="food-card-body"><div><h4>Aloo Paratha</h4><p>Stuffed potato flatbread</p></div><button type="button" class="menu-select-btn" data-food="Aloo Paratha">+ Select</button></div>
+                    </article>
+                    <article class="food-card" data-food="Masala Omelette" data-meal="Breakfast">
+                        <div class="food-image food-omelette"></div>
+                        <div class="food-card-body"><div><h4>Masala Omelette</h4><p>Spiced egg omelette</p></div><button type="button" class="menu-select-btn" data-food="Masala Omelette">+ Select</button></div>
+                    </article>
+                    <article class="food-card" data-food="Chana" data-meal="Breakfast">
+                        <div class="food-image food-chana"></div>
+                        <div class="food-card-body"><div><h4>Chana</h4><p>Traditional chickpea curry</p></div><button type="button" class="menu-select-btn" data-food="Chana">+ Select</button></div>
+                    </article>
+                    <article class="food-card" data-food="Halwa Puri" data-meal="Breakfast">
+                        <div class="food-image food-halwa"></div>
+                        <div class="food-card-body"><div><h4>Halwa Puri</h4><p>Classic breakfast combination</p></div><button type="button" class="menu-select-btn" data-food="Halwa Puri">+ Select</button></div>
+                    </article>
+                    <article class="food-card" data-food="Paratha and Tea" data-meal="Breakfast">
+                        <div class="food-image food-tea"></div>
+                        <div class="food-card-body"><div><h4>Paratha & Tea</h4><p>Simple breakfast combo</p></div><button type="button" class="menu-select-btn" data-food="Paratha and Tea">+ Select</button></div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="menu-panel" data-meal-panel="Lunch" hidden>
+                <div class="menu-panel-heading">
+                    <div><span class="eyebrow">AFTERNOON MENU</span><h3>Lunch selection</h3></div>
+                    <span>Available dishes</span>
+                </div>
+                <div class="menu-grid">
+                    <article class="food-card" data-food="Chicken Biryani" data-meal="Lunch">
+                        <div class="food-image food-biryani"><span class="food-category">POPULAR</span></div>
+                        <div class="food-card-body"><div><h4>Chicken Biryani</h4><p>Spiced rice with chicken</p></div><button type="button" class="menu-select-btn" data-food="Chicken Biryani">+ Select</button></div>
+                    </article>
+                    <article class="food-card" data-food="Chicken Korma" data-meal="Lunch">
+                        <div class="food-image food-korma"></div>
+                        <div class="food-card-body"><div><h4>Chicken Korma</h4><p>Rich traditional curry</p></div><button type="button" class="menu-select-btn" data-food="Chicken Korma">+ Select</button></div>
+                    </article>
+                    <article class="food-card" data-food="Daal Chawal" data-meal="Lunch">
+                        <div class="food-image food-daal"></div>
+                        <div class="food-card-body"><div><h4>Daal Chawal</h4><p>Lentils served with rice</p></div><button type="button" class="menu-select-btn" data-food="Daal Chawal">+ Select</button></div>
+                    </article>
+                    <article class="food-card" data-food="Seasonal Sabzi" data-meal="Lunch">
+                        <div class="food-image food-sabzi"></div>
+                        <div class="food-card-body"><div><h4>Seasonal Sabzi</h4><p>Fresh vegetable curry</p></div><button type="button" class="menu-select-btn" data-food="Seasonal Sabzi">+ Select</button></div>
+                    </article>
+                    <article class="food-card" data-food="Roti" data-meal="Lunch">
+                        <div class="food-image food-roti"></div>
+                        <div class="food-card-body"><div><h4>Roti</h4><p>Fresh whole-wheat chapati</p></div><button type="button" class="menu-select-btn" data-food="Roti">+ Select</button></div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="menu-panel" data-meal-panel="Dinner" hidden>
+                <div class="menu-panel-heading">
+                    <div><span class="eyebrow">EVENING MENU</span><h3>Dinner selection</h3></div>
+                    <span>Available dishes</span>
+                </div>
+                <div class="menu-grid">
+                    <article class="food-card" data-food="Chicken Salan" data-meal="Dinner">
+                        <div class="food-image food-salan"></div>
+                        <div class="food-card-body"><div><h4>Chicken Salan</h4><p>Homestyle chicken curry</p></div><button type="button" class="menu-select-btn" data-food="Chicken Salan">+ Select</button></div>
+                    </article>
+                    <article class="food-card" data-food="Chicken Korma" data-meal="Dinner">
+                        <div class="food-image food-korma"></div>
+                        <div class="food-card-body"><div><h4>Chicken Korma</h4><p>Traditional creamy curry</p></div><button type="button" class="menu-select-btn" data-food="Chicken Korma">+ Select</button></div>
+                    </article>
+                    <article class="food-card" data-food="Daal Chawal" data-meal="Dinner">
+                        <div class="food-image food-daal"></div>
+                        <div class="food-card-body"><div><h4>Daal Chawal</h4><p>Lentils served with rice</p></div><button type="button" class="menu-select-btn" data-food="Daal Chawal">+ Select</button></div>
+                    </article>
+                    <article class="food-card" data-food="Roti" data-meal="Dinner">
+                        <div class="food-image food-roti"></div>
+                        <div class="food-card-body"><div><h4>Roti</h4><p>Fresh whole-wheat chapati</p></div><button type="button" class="menu-select-btn" data-food="Roti">+ Select</button></div>
+                    </article>
+                    <article class="food-card" data-food="Naan" data-meal="Dinner">
+                        <div class="food-image food-naan"></div>
+                        <div class="food-card-body"><div><h4>Naan</h4><p>Traditional baked flatbread</p></div><button type="button" class="menu-select-btn" data-food="Naan">+ Select</button></div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="menu-note">
+                <span>i</span>
+                <p>Menu selections are organized by meal service. The current regression model uses the number of selected dishes as an input; it does not yet learn separate demand patterns for individual dishes.</p>
+            </div>
+        </section>
+
+        <!-- ACTUAL RECORDS -->
+        <section id="records" class="page-section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">REAL CAFETERIA OBSERVATIONS</span>
+                    <h2>Record a completed meal service</h2>
+                    <p>Enter actual preparation and serving figures to build a record of cafeteria operations.</p>
+                </div>
+                <span class="section-number">03 / RECORDS</span>
+            </div>
+
+            <div class="panel">
+                <form id="record-form">
+                    <div class="form-grid">
+                        <div class="form-group"><label for="record-date">Service date</label><input type="date" id="record-date" required></div>
+                        <div class="form-group"><label for="record-day">Day</label><select id="record-day" required><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></div>
+                        <div class="form-group"><label for="record-meal">Meal service</label><select id="record-meal" required><option>Breakfast</option><option>Lunch</option><option>Dinner</option></select></div>
+                        <div class="form-group"><label for="record-attendance">Expected attendance</label><input type="number" id="record-attendance" min="0" required></div>
+                        <div class="form-group"><label for="record-prepared">Meals prepared</label><input type="number" id="record-prepared" min="0" required></div>
+                        <div class="form-group"><label for="record-served">Meals served</label><input type="number" id="record-served" min="0" required></div>
+                        <div class="form-group"><label for="record-leftover">Meals left over</label><input type="number" id="record-leftover" min="0" required></div>
+                        <div class="form-group"><label for="record-menu-count">Number of dishes</label><input type="number" id="record-menu-count" min="1" value="1" required></div>
+                        <div class="form-group full-width"><label for="record-menu-items">Menu items served</label><input type="text" id="record-menu-items" placeholder="e.g. Chicken Biryani, Raita, Salad"></div>
+                    </div>
+                    <button type="submit" id="save-record-button" class="primary-button">Save cafeteria record <span>→</span></button>
+                    <p id="record-message" class="form-message" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- ANALYTICS -->
+        <section id="analytics" class="page-section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">DATA EXPLORATION</span>
+                    <h2>Cafeteria analytics</h2>
+                    <p>Explore meal activity, attendance and leftover patterns.</p>
+                </div>
+                <span class="section-number">04 / ANALYTICS</span>
+            </div>
+
+            <div class="panel filter-panel">
+                <div class="panel-heading"><div><span class="eyebrow">CUSTOMIZE VIEW</span><h3>Filter records</h3></div></div>
+                <div class="filter-grid">
+                    <div class="form-group"><label for="filter-start">From date</label><input type="date" id="filter-start"></div>
+                    <div class="form-group"><label for="filter-end">To date</label><input type="date" id="filter-end"></div>
+                    <div class="form-group"><label for="filter-meal">Meal service</label><select id="filter-meal"><option value="All">All meals</option><option>Breakfast</option><option>Lunch</option><option>Dinner</option></select></div>
+                    <div class="form-group"><label for="filter-day">Day</label><select id="filter-day"><option value="All">All days</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></div>
+                    <div class="form-group"><label for="filter-source">Data source</label><select id="filter-source"><option value="All">All records</option><option value="Synthetic">Synthetic</option><option value="Actual">Actual</option></select></div>
+                </div>
+                <div class="filter-actions">
+                    <button type="button" id="apply-filters" class="primary-button compact-button">Apply filters</button>
+                    <button type="button" id="reset-filters" class="secondary-button">Reset</button>
+                </div>
+                <p id="analytics-status" class="form-message" aria-live="polite"></p>
+            </div>
+
+            <div class="stats-grid analytics-stats">
+                <article class="stat-card stat-green"><span class="stat-label">Total records</span><strong id="analytics-records">—</strong><small>Filtered observations</small></article>
+                <article class="stat-card stat-peach"><span class="stat-label">Meals served</span><strong id="analytics-served">—</strong><small>Total servings</small></article>
+                <article class="stat-card stat-lilac"><span class="stat-label">Food leftover</span><strong id="analytics-leftover">—</strong><small>Total leftover portions</small></article>
+                <article class="stat-card stat-yellow"><span class="stat-label">Average attendance</span><strong id="analytics-attendance">—</strong><small>Per recorded service</small></article>
+            </div>
+
+            <div class="content-grid analytics-grid">
+                <div class="panel">
+                    <div class="panel-heading"><div><span class="eyebrow">WEEKLY PATTERN</span><h3>Average attendance by day</h3></div></div>
+                    <div id="weekday-chart" class="chart-area"></div>
+                </div>
+                <div class="panel">
+                    <div class="panel-heading"><div><span class="eyebrow">MEAL COMPARISON</span><h3>Average servings by meal</h3></div></div>
+                    <div id="meal-chart" class="chart-area"></div>
+                </div>
+            </div>
+
+            <div class="panel source-panel">
+                <div class="panel-heading"><div><span class="eyebrow">DATA COMPOSITION</span><h3>Where records come from</h3></div></div>
+                <div id="source-breakdown" class="source-breakdown"></div>
+            </div>
+        </section>
+
+        <!-- MODEL PERFORMANCE -->
+        <section id="model" class="page-section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">MODEL EVALUATION</span>
+                    <h2>Machine learning performance</h2>
+                    <p>Compare regression models and inspect the selected model's test metrics.</p>
+                </div>
+                <span class="section-number">05 / MODEL</span>
+            </div>
+
+            <div class="panel selected-model-panel">
+                <span class="eyebrow">SELECTED MODEL</span>
+                <h3 id="selected-model">Loading model...</h3>
+                <p>Selected using validation performance, then evaluated on held-out test records.</p>
+            </div>
+
+            <div class="stats-grid model-stats">
+                <article class="stat-card stat-green"><span class="stat-label">R² score</span><strong id="metric-r2">—</strong><small>Coefficient of determination</small></article>
+                <article class="stat-card stat-peach"><span class="stat-label">MAE</span><strong id="metric-mae">—</strong><small>Mean absolute error</small></article>
+                <article class="stat-card stat-lilac"><span class="stat-label">RMSE</span><strong id="metric-rmse">—</strong><small>Root mean squared error</small></article>
+            </div>
+
+            <div class="panel">
+                <div class="panel-heading"><div><span class="eyebrow">MODEL COMPARISON</span><h3>Candidate model results</h3></div></div>
+                <div class="table-scroll">
+                    <table class="comparison-table">
+                        <thead id="model-table-head"></thead>
+                        <tbody id="model-comparison"></tbody>
+                    </table>
+                </div>
+                <p class="table-note">Metrics are based on the synthetic dataset's held-out test set for the selected model and validation comparisons for candidate selection. They should not be interpreted as real-world accuracy.</p>
+            </div>
+        </section>
+
+        <footer class="app-footer">
+            <a href="#" class="footer-brand">SmartPlate<span>.</span></a>
+            <p>Food intelligence for smarter cafeteria planning.</p>
+            <small>Machine learning demonstration · Synthetic training dataset</small>
+        </footer>
+    </main>
+</div>
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+date,day_of_week,meal_type,menu_items,menu_item_count,expected_attendance,meals_prepared,meals_served,food_leftover
+2026-12-26,Saturday,Lunch,"chicken,naan",1,150,200,30,5
+2026-12-27,Sunday,Dinner,"Chicken Salan, Daal Chawal",2,200,150,120,30

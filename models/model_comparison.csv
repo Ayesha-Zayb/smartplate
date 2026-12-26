@@ -1,0 +1,4 @@
+Model,Validation_MAE,Validation_RMSE,Validation_R2
+Linear Regression,5.387,6.8,0.9667
+Random Forest,5.908,7.603,0.9583
+Extra Trees,6.117,7.824,0.9559
