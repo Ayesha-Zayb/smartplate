@@ -1,0 +1,12 @@
+{
+  "data_source": "synthetic",
+  "is_synthetic": true,
+  "total_records": 540,
+  "date_start": "2026-06-28",
+  "date_end": "2026-12-24",
+  "mean_demand": 191.69,
+  "std_demand": 38.9,
+  "min_demand": 108,
+  "max_demand": 299,
+  "best_model_name": "Linear Regression"
+}

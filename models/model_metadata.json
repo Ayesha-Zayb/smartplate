@@ -1,0 +1,130 @@
+{
+  "trained_at_utc": "2026-12-25 12:57:23 UTC",
+  "sklearn_version": "1.10.0",
+  "random_seed": 42,
+  "data_source": "synthetic",
+  "is_synthetic": true,
+  "split_method": "Chronological holdout split (no future leakage)",
+  "test_size_ratio": 0.2,
+  "total_records": 540,
+  "train_records": 432,
+  "test_records": 108,
+  "train_date_range": {
+    "start": "2026-06-28",
+    "end": "2026-11-18"
+  },
+  "test_date_range": {
+    "start": "2026-11-19",
+    "end": "2026-12-24"
+  },
+  "input_columns": [
+    "date",
+    "day_of_week",
+    "meal_type",
+    "menu_items",
+    "meal_category",
+    "popularity_tier",
+    "expected_attendance",
+    "weather_condition",
+    "temperature_c",
+    "is_weekend",
+    "is_exam_period",
+    "special_event"
+  ],
+  "target_column": "actual_demand",
+  "best_model_name": "Linear Regression",
+  "selection_criterion": "Lowest holdout test RMSE (tie-broken by MAE)",
+  "models": {
+    "Linear Regression": {
+      "artifact_file": "linear_regression.joblib",
+      "metrics": {
+        "mae": 5.97,
+        "rmse": 7.55,
+        "r2": 0.9633
+      },
+      "train_metrics": {
+        "mae": 6.03,
+        "rmse": 7.66,
+        "r2": 0.9602
+      },
+      "hyperparameters": {
+        "fit_intercept": true
+      }
+    },
+    "Decision Tree Regressor": {
+      "artifact_file": "decision_tree.joblib",
+      "metrics": {
+        "mae": 7.77,
+        "rmse": 9.8,
+        "r2": 0.9381
+      },
+      "train_metrics": {
+        "mae": 5.48,
+        "rmse": 6.9,
+        "r2": 0.9677
+      },
+      "hyperparameters": {
+        "max_depth": 8,
+        "min_samples_leaf": 5,
+        "random_state": 42
+      }
+    },
+    "Random Forest Regressor": {
+      "artifact_file": "random_forest.joblib",
+      "metrics": {
+        "mae": 6.86,
+        "rmse": 8.53,
+        "r2": 0.9531
+      },
+      "train_metrics": {
+        "mae": 4.47,
+        "rmse": 5.77,
+        "r2": 0.9774
+      },
+      "hyperparameters": {
+        "max_depth": 12,
+        "min_samples_leaf": 3,
+        "n_estimators": 220,
+        "random_state": 42
+      }
+    }
+  },
+  "assumptions": {
+    "random_seed": 42,
+    "num_days": 180,
+    "base_hostel_capacity": 260,
+    "meals_per_day": [
+      "Breakfast",
+      "Lunch",
+      "Dinner"
+    ],
+    "meal_attendance_rates": {
+      "Breakfast": 0.68,
+      "Lunch": 0.78,
+      "Dinner": 0.84
+    },
+    "category_multipliers": {
+      "Vegetarian": 0.94,
+      "Standard": 1.0,
+      "Protein": 1.04,
+      "Special": 1.12
+    },
+    "popularity_multipliers": {
+      "Low": 0.93,
+      "Medium": 1.0,
+      "High": 1.07
+    },
+    "weather_multipliers": {
+      "Clear": 1.0,
+      "Cloudy": 1.01,
+      "Rainy": 1.05,
+      "Hot": 0.96
+    },
+    "weekend_attendance_factor": 0.78,
+    "exam_period_demand_factor": 1.06,
+    "special_event_bonus_portions": 22,
+    "random_noise_std_portions": 6.5,
+    "naive_kitchen_buffer_pct": 14.0,
+    "note": "Synthetic demonstration dataset modeled on a 260-student university hostel. It does not represent real cafeteria observations or measured food waste."
+  }
+}
